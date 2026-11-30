@@ -1,4 +1,4 @@
-# ALTA Organizational Knowledge Assistant (Pinecone + OpenAI)
+# ALTA AI : Organizational Knowledge Assistant
 
 A browser-based organizational knowledge assistant built with Streamlit. It supports document upload, extraction, chunking, vector indexing, semantic retrieval, conversational follow-ups, and source references.
 
